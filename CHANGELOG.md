@@ -1,4 +1,29 @@
 
+## [1.0.10](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/compare/v1.0.9...v1.0.10) (2026-12-16)
+
+### Bug Fixes
+
+* **deps:** Update dependency org.apache.maven:maven-plugin-api to v3.10.1 ([9ec8cf1](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/commit/9ec8cf18ca15a79b928a85bd68ef25f45efb72e7))
+
+* **deps:** Update dependency org.apache.maven:maven-plugin-api to v3.10.3 ([288fb9a](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/commit/288fb9a8952da8e992176273e6939ef43a5ebd47))
+
+* **deps:** Update zap-java.version to v1.0.19 ([ef436a7](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/commit/ef436a765d4de91e3158569a6ab4ce961cffc35a))
+
+
+
+### Dependency Updates
+
+* **deps:** Update dependency maven to v3.10.1 ([c6d5306](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/commit/c6d5306c9ea10fe1ee7ebbd4491a0ddab729b5d2))
+
+* **deps:** Update dependency org.apache.maven.plugins:maven-failsafe-plugin to v3.7.0 ([33e080a](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/commit/33e080a12415fc1607b92ffdaabf1696ecd5a704))
+
+* **deps:** Update dependency maven to v3.10.3 ([fa321d5](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/commit/fa321d57e58dd4bf57efc1e5839e9d93424a1c59))
+
+* **deps:** Update dependency java-jdk to v17.0.21+100000002 ([2d7683f](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/commit/2d7683fbcaa320ca010969afab421d9ae1b379f2))
+
+
+
+
 ## [1.0.9](https://github.com/ContinuousSecurityTooling/zap-maven-plugin/compare/v1.0.8...v1.0.9) (2026-10-30)
 
 
